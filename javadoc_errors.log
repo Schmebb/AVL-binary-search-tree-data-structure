@@ -1,0 +1,157 @@
+Binary Tree and Binary Search Tree don't have documentation because documenting them again is redundant. It was done in assignment 1.
+Loading source file src/Start.java...
+Loading source file src/AutomatedExperiment.java...
+Loading source file src/AVLTree.java...
+Constructing Javadoc information...
+src/AVLTree.java:10: error: cannot find symbol
+public class AVLTree<dataType extends Comparable<? super dataType>> extends BinaryTree<dataType>
+                                                                            ^
+  symbol: class BinaryTree
+src/AVLTree.java:35: error: cannot find symbol
+   public int height ( BinaryTreeNode<dataType> node )
+                       ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:48: error: cannot find symbol
+   public int balanceFactor ( BinaryTreeNode<dataType> node )
+                              ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:56: error: cannot find symbol
+   public void fixHeight ( BinaryTreeNode<dataType> node )
+                           ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:66: error: cannot find symbol
+   public BinaryTreeNode<dataType> rotateRight ( BinaryTreeNode<dataType> p )
+                                                 ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:66: error: cannot find symbol
+   public BinaryTreeNode<dataType> rotateRight ( BinaryTreeNode<dataType> p )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:81: error: cannot find symbol
+   public BinaryTreeNode<dataType> rotateLeft ( BinaryTreeNode<dataType> q )
+                                                ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:81: error: cannot find symbol
+   public BinaryTreeNode<dataType> rotateLeft ( BinaryTreeNode<dataType> q )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:97: error: cannot find symbol
+   public BinaryTreeNode<dataType> balance ( BinaryTreeNode<dataType> p )
+                                             ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:97: error: cannot find symbol
+   public BinaryTreeNode<dataType> balance ( BinaryTreeNode<dataType> p )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:133: error: cannot find symbol
+   public BinaryTreeNode<dataType> insert ( dataType d, String s, double cs, BinaryTreeNode<dataType> node )
+                                                                             ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:133: error: cannot find symbol
+   public BinaryTreeNode<dataType> insert ( dataType d, String s, double cs, BinaryTreeNode<dataType> node )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:155: error: cannot find symbol
+   public BinaryTreeNode<dataType> delete ( dataType d, BinaryTreeNode<dataType> node )
+                                                        ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:155: error: cannot find symbol
+   public BinaryTreeNode<dataType> delete ( dataType d, BinaryTreeNode<dataType> node )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:177: error: cannot find symbol
+   public BinaryTreeNode<dataType> findMin ( BinaryTreeNode<dataType> node )
+                                             ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:177: error: cannot find symbol
+   public BinaryTreeNode<dataType> findMin ( BinaryTreeNode<dataType> node )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:185: error: cannot find symbol
+   public BinaryTreeNode<dataType> removeMin ( BinaryTreeNode<dataType> node )
+                                               ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:185: error: cannot find symbol
+   public BinaryTreeNode<dataType> removeMin ( BinaryTreeNode<dataType> node )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:193: error: cannot find symbol
+   public BinaryTreeNode<dataType> find ( dataType d )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:200: error: cannot find symbol
+   public BinaryTreeNode<dataType> find ( dataType d, BinaryTreeNode<dataType> node )
+                                                      ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:200: error: cannot find symbol
+   public BinaryTreeNode<dataType> find ( dataType d, BinaryTreeNode<dataType> node )
+          ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+src/AVLTree.java:229: error: cannot find symbol
+   public void treeOrder ( BinaryTreeNode<dataType> node, int level )
+                           ^
+  symbol:   class BinaryTreeNode
+  location: class AVLTree<dataType>
+  where dataType is a type-variable:
+    dataType extends Comparable<? super dataType> declared in class AVLTree
+22 errors
